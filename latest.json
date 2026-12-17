@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.2",
-    "tag":  "v1.2.2",
-    "zip_url":  "https://github.com/bodyqulll/fort-releases/releases/download/v1.2.2/ayoma-1.2.2.zip",
-    "zip_sha256":  "33f1714accad662edbdb7a487c23838d2063a0f6268703152dad2200dc18248a",
-    "launcher_url":  "https://github.com/bodyqulll/fort-releases/releases/download/v1.2.2/ayoma-launcher.exe",
+    "version":  "1.2.3",
+    "tag":  "v1.2.3",
+    "zip_url":  "https://github.com/bodyqulll/fort-releases/releases/download/v1.2.3/ayoma-1.2.3.zip",
+    "zip_sha256":  "1c2e87fe1e66c93f6137be4c40efed3da9087d1da0bd4bcfa7894cc5d1352d00",
+    "launcher_url":  "https://github.com/bodyqulll/fort-releases/releases/download/v1.2.3/ayoma-launcher.exe",
     "launcher_sha256":  "67ae801826da40b375b3111a0cb4247e8bb35ed5e3588f7375d81e38e49e1e91"
 }
