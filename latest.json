@@ -1,9 +1,9 @@
 {
-  "version": "1.6.11",
-  "tag": "v1.6.11",
-  "zip_url": "https://github.com/bodyqulll/fort-releases/releases/download/v1.6.11/ayoma-1.6.11.zip",
-  "zip_sha256": "ecb63d83cbe48741b777b79805091598c0f4e9a6ba407b00c44234f5da6511ec",
-  "launcher_url": "https://github.com/bodyqulll/fort-releases/releases/download/v1.6.11/ayoma-launcher.exe",
-  "launcher_sha256": "70b86067976cf151921e6aa194c6fac9fb8e33138a2ad2bfb6e9171419bf5c88",
-  "sig": "n0J7iNr6nKghrURw4h8Xte11ZtRWhBE6nacMAw9LLdeCD2Vrm98WbEV3VGZLeyeDnGv/8N51cAxH5gx8Dq50K0PdZIY7cpaDeEEpE/ITL6mgEZy+v6fKGRQkcYf336XMwMKydIvjWuEhE7Y9dpSFkAAkHqXvOgeX32f07MzO9eXjtz7xKS618/zbqmhTu+bBjB3NoS4H2GvloNK09bJvN5/yHLvytYxoiEAN2dgaYJT1qhfewQTliMDQbIr9qUqNK3Z5AfvBGNBtmUkFAq83YGfhwBm0maSBpdu5GcRBSDNQWu+2l22WbwaLzm4ZOQ+NQD8S0ntrpsfr9kNGzg6+y+nEWCrqf8cvs0mpZ67NhvBxU6c8owSwgxLgz9JP7b6zr326erDQaTlvpmDdpNhY19c39TPrvaSRW0ETbNBDLSH+jZlEd1TB2L5Ohtx2Dz2erOdmHOduC4vqThSEM/4DtgFTWbEP4XqAJ5HzTVkqZS2vHh5JKA4Nkps5Xu0YGhLH"
+    "version":  "1.7.0",
+    "tag":  "v1.7.0",
+    "zip_url":  "https://github.com/bodyqulll/fort-releases/releases/download/v1.7.0/ayoma-1.7.0.zip",
+    "zip_sha256":  "2dbd1abfe5f928b902b245815ee55e6bc4ae798a43c600e71c719f05b2e1e79f",
+    "launcher_url":  "https://github.com/bodyqulll/fort-releases/releases/download/v1.7.0/ayoma-launcher.exe",
+    "launcher_sha256":  "70b86067976cf151921e6aa194c6fac9fb8e33138a2ad2bfb6e9171419bf5c88",
+    "sig":  "TGD/WFjaey6qYD41O6OfWgxTuC5pQXyguun+ST5RXu2x/ew9zQdshhmF5Kig3ZXBHc4QbyHy4c1pxqQztB0+/Pl2KC0HMvzFqoVCSXSHS/Tainpwj7/pB2KUvSTiHFy0I75t6Ly9RFUUL3Q6Hju/odqyNtLsRhmszy4x0g28CTDRYkLHUa6rTWbRkrJ6i8jNeqGy4mGSu4r5xJTrhraSiklh+2I3NTbcCA14pgSceYvnVo8izU/G2umt2N8qt5yXc3vXoOCXv6yhrPrHXZSgmBCdb+jwPyGPzWgWxYBjZ0FjBsoHj9pHQJ4GsmQ1XZl+dyGvnQ6w47YFzeoLWh0HE0Fk6GQtknh9M37If8/0Z0tm+WASiabg7Tw7HXITTTNF2vOt/t4cpMBUIDPF9K8E31pgPlzgU46PV819IwFws+5GSVDCfrBCMRm6e8O3FNrtKroIZlvNL9YoB3CyIZ/Qr1yKBNwy2THhxivsQqzWnY3KYvMzdDQ9zCSupkiLzdIW"
 }
